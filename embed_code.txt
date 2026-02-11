@@ -1,0 +1,8 @@
+Video URL:
+https://casca32020.github.io/player/?list=https://raw.githubusercontent.com/casca32020/196a9cbddc6f77a3/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://casca32020.github.io/player/?list=https://raw.githubusercontent.com/casca32020/196a9cbddc6f77a3/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English [Full]): https://user-images.lasyhost.tech/subtitles/7a70b1f5f497ef812a599038c5b0e801.ass
